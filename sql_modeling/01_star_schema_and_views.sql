@@ -103,3 +103,13 @@ SELECT
   ROUND(SAFE_DIVIDE(SUM(items_reordenados), SUM(items_en_carrito)) * 100, 2) AS pct_unidades_recurrentes
 FROM ordenes_detalle
 GROUP BY 1, 2, 3;
+
+-- 5  . Creación de Tablas Materializadas para Consultas Analíticas
+CREATE OR REPLACE TABLE `retail-data-pipeline-gcp.retail_dw.mart_kpi_departamentos` AS
+SELECT * FROM `retail-data-pipeline-gcp.retail_dw.vw_kpi_departamentos`;
+
+CREATE OR REPLACE TABLE `retail-data-pipeline-gcp.retail_dw.mart_top_productos_departamento` AS
+SELECT * FROM `retail-data-pipeline-gcp.retail_dw.vw_top_productos_departamento`;
+
+CREATE OR REPLACE TABLE `retail-data-pipeline-gcp.retail_dw.mart_demanda_horaria` AS
+SELECT * FROM `retail-data-pipeline-gcp.retail_dw.vw_demanda_horaria`;
