@@ -4,6 +4,11 @@ Proyecto de ingeniería y analítica de datos de extremo a extremo (*End-to-End*
 
 ---
 
+![Dashboard Ejecutivo Looker Studio](dashboard-retail-pipeline-gcp.png) 
+
+**[Ver Dashboard Interactivo en Looker Studio](https://datastudio.google.com/reporting/4d2d1ce1-9060-4842-9aab-d06df4971321)**
+---
+
 ## Arquitectura del Flujo de Datos
 
 ```text
